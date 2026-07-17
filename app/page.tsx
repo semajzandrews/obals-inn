@@ -30,7 +30,7 @@ export default function Home() {
         </div>
         <div className="mx-auto mt-6 max-w-6xl border-t border-[rgba(200,162,74,0.12)] pt-4 text-[0.72rem] text-[rgba(244,236,221,0.4)]">
           <a href="https://bysemaj.com" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center transition-colors hover:text-[var(--accent)]">
-            built by bysemaj.com
+            built bysemaj.com
           </a>
         </div>
       </footer>
